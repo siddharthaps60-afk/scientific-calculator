@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #1f1f1f;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculator {
+    background: #2d2d2d;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    font-size: 24px;
+    text-align: right;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 80px);
+    gap: 10px;
+}
+
+button {
+    height: 60px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #4CAF50;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover{
+    background:#2e7d32;
+    transform:scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+button{
+    transition:0.3s;
+}
+
+.calculator{
+    animation:fadeIn 1s;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.history{
+    margin-top:20px;
+    background:#2b2b2b;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    width:320px;
+}
+
+.history h3{
+    margin-bottom:10px;
+}
+
+.history ul{
+    list-style:none;
+    padding:0;
+}
+
+.history li{
+    padding:5px;
+    border-bottom:1px solid #555;
+}
